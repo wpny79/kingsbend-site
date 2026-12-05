@@ -310,23 +310,45 @@
       border-bottom: 1px solid var(--hairline);
     }
 
-    .steps li.offer {
+    .steps .label {
+      font-weight: 750;
+      color: #FFFFFF;
+    }
+
+    @media (hover: hover) {
+      .steps li:hover { transform: translateX(6px); }
+    }
+
+    .work-body {
+      min-width: 0;
+    }
+
+    .work-note {
+      margin: 0;
+      padding-top: 2rem;
+      font-size: clamp(1.5rem, 1.3rem + 0.9vw, 1.95rem);
+      line-height: 1.45;
+      color: #F1F8F7;
+    }
+
+    .offer {
       margin-top: 1.75rem;
       padding: 2rem 1.5rem;
       border: 1px solid rgba(126, 201, 194, 0.55);
       border-radius: 18px;
       background: linear-gradient(135deg, rgba(126, 201, 194, 0.16), rgba(126, 201, 194, 0.05));
+      font-size: clamp(1.5rem, 1.3rem + 0.9vw, 1.95rem);
+      line-height: 1.45;
+      color: #F1F8F7;
     }
+
+    .offer p { margin: 0; }
 
     .offer .lead {
       display: block;
       margin-bottom: 0.15em;
       font-weight: 750;
       color: #FFFFFF;
-    }
-
-    @media (hover: hover) {
-      .steps li:not(.offer):hover { transform: translateX(6px); }
     }
 
 
@@ -540,11 +562,17 @@
     <section class="work" aria-labelledby="work-heading">
       <div class="inner">
         <h2 id="work-heading">What we do</h2>
-        <ol class="steps" role="list">
-          <li>We fix the PDFs you post, like agendas, minutes, and forms, so they work for people who use screen readers and other assistive tools.</li>
-          <li>Every file comes back with an accessibility checker report.</li>
-          <li class="offer"><div><span class="lead">Want to see the work first?</span> We'll do a free three-page sample on one of your own documents.</div></li>
-        </ol>
+        <div class="work-body">
+          <ol class="steps" role="list">
+            <li><div><strong class="label">Forms.</strong> We make the fillable forms residents use to apply for things work for people who use screen readers and other assistive tools.</div></li>
+            <li><div><strong class="label">Documents.</strong> We fix agendas, minutes, and the other PDFs you post the same way.</div></li>
+            <li><div><strong class="label">Monthly upkeep.</strong> If you post new agendas and minutes every month, we keep them accessible as they go up.</div></li>
+          </ol>
+          <p class="work-note">Captions for meeting recordings are available on request.</p>
+          <div class="offer">
+            <p>Every file comes back with an accessibility checker report. <span class="lead">Want to see the work first?</span> We'll do a free three-page sample on one of your own documents.</p>
+          </div>
+        </div>
       </div>
     </section>
 
