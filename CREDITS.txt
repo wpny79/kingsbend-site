@@ -1,0 +1,17 @@
+Kingsbend website credits
+
+Hero and contact background photo
+  "Aerial View of River Delta and Sand Dunes" by Pok Rie
+  Page: https://www.pexels.com/photo/aerial-view-of-river-delta-and-sand-dunes-37245159/
+  Photographer: Pok Rie
+  Source: Pexels (published Apr 25, 2026), 4730 x 3151 original
+  License: Pexels License, https://www.pexels.com/license/
+           Free for commercial use, no attribution required. Credit given here voluntarily.
+  Changes: cropped, resized, compressed (AVIF, WebP, JPEG), darkened with a CSS overlay.
+  The social preview image (og-image.jpg) is made from the same photo plus the Kingsbend logo and tagline.
+
+Typeface
+  Urbanist by Corey Hu / The Urbanist Project Authors, SIL Open Font License 1.1 (OFL.txt)
+
+Logo and icons
+  Kingsbend brand files, made for Kingsbend.
